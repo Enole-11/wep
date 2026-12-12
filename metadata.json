@@ -1,0 +1,6 @@
+{
+  "name": "Decohonor EIRL — Acabados, Melamina y Aluminio",
+  "description": "Web institucional y catálogo interactivo de Decohonor EIRL (RUC: 20543987949). Especialistas en pintura arquitectónica, mobiliario en melamina y carpintería de aluminio con cotizador referencial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
